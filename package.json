@@ -14,9 +14,12 @@
     "webpack:watch": "webpack --watch",
     "webpack:prod": "cross-env NODE_ENV=production webpack",
     "electron:start": "electron src-main/entrypoint.js",
-    "electron:package:dir": "electron-builder --dir"
+    "electron:package:dir": "electron-builder --dir",
+    "wcompile": "npm run webpack:compile",
+    "estart": "npm run electron:start"
   },
   "dependencies": {
+    "lucide-react": "^0.562.0",
     "semver": "^7.7.3"
   },
   "devDependencies": {

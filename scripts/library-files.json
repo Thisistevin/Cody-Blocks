@@ -225,6 +225,11 @@
     "sha256": "abdae06a3995ffdaec7a24deae4a02898c2312582edb703206cb1fe08a1e7f72"
   },
   {
+    "src": "https://assets.scratch.mit.edu/0859ac8c82aea1a0703060304b0d393c.png",
+    "md5": "0859ac8c82aea1a0703060304b0d393c",
+    "sha256": "2eabd29413c6b8b15c63a638ac968696bae494fc6a85d395040d056ffe464688"
+  },
+  {
     "src": "https://assets.scratch.mit.edu/093a9410933f7d01f459f08bcb01735b.svg",
     "md5": "093a9410933f7d01f459f08bcb01735b",
     "sha256": "043e183a3292ca3e3d08f6baa790e310824f103c00f51e0140a66a25b1afe138"
@@ -2363,6 +2368,11 @@
     "src": "https://assets.scratch.mit.edu/5b1a88cd6db7e239642d7ca8a0d74a1a.wav",
     "md5": "5b1a88cd6db7e239642d7ca8a0d74a1a",
     "sha256": "7998fafd6082a5b6d77b4cd299301908f7a7ebd1884ed8e7d1ef304ebe0a3ef9"
+  },
+  {
+    "src": "https://assets.scratch.mit.edu/5b5734e1dc92ef20de4e9cb38d418720.png",
+    "md5": "5b5734e1dc92ef20de4e9cb38d418720",
+    "sha256": "d54be47725e3d27256e1542e19783b72744a877f0a71ceb9d8648d022e00184f"
   },
   {
     "src": "https://assets.scratch.mit.edu/5b67cb843dcc9dabdc580b9e35e95659.svg",
